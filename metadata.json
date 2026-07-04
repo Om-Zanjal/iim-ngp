@@ -1,0 +1,6 @@
+{
+  "name": "PHC & CHC Management Dashboard",
+  "description": "Comprehensive Primary and Community Health Center management, patient registration with ABHA, medicine stock control, OPD/IPD queues, doctor/staff attendance, and real-time public health analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
